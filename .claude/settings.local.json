@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(deactivate)",
+      "Bash(pyenv versions *)",
+      "Read(//usr/bin/**)",
+      "Bash(curl -s -o /tmp/ipl-jobs-resp3.json -w 'HTTP %{http_code}\\\\n' -X POST http://127.0.0.1:8124/jobs -F 'file=@/tmp/ipl-test-upload.png;type=image/png' -F filter=grayscale)",
+      "Bash(pkill -f \"uvicorn app.main:app --port 8124\")",
+      "Bash(rm -rf /tmp/ipl-http-smoke /tmp/ipl-http-smoke2 /tmp/ipl-smoke-storage /tmp/ipl-test-upload.png /tmp/ipl-jobs-resp*.json /tmp/ipl-openapi.json /tmp/ipl-uvicorn*.log /tmp/kombu_check)"
+    ]
+  }
+}
